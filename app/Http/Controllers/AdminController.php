@@ -48,7 +48,7 @@ class AdminController extends Controller
             ['dokumen' => 'Instruksi Kepala Desa', 'kategori_dokumen' => 'Instruksi', 'dokumen_hukum' => 'Peraturan Desa No.5 Tahun 2018', 'perubahan' => '2022-07-05'],
             ['dokumen' => 'Rencana Pembangunan Desa', 'kategori_dokumen' => 'Perencanaan', 'dokumen_hukum' => 'UU No.25 Tahun 2004', 'perubahan' => '2022-08-22'],
             ['dokumen' => 'APB Desa', 'kategori_dokumen' => 'Anggaran', 'dokumen_hukum' => 'UU No.17 Tahun 2003', 'perubahan' => date('Y-m-d')],
-            ['dokumen' => 'Laporan Pertanggungjawaban', 'kategori_dokumen' => 'Laporan', 'dokumen_hukum' => 'Permendagri No.20 Tahun 2018', 'perubahan' => date('Y-m-d')],
+            ['dokumen' => 'Laporan Pertanggungjawaban', 'kategori_dokumen' => 'Laporan', 'dokumen_hukum' => 'Permendagri No.20 Tahun 2017', 'perubahan' => date('Y-m-d')],
         ];
 
         $riwayat = [
